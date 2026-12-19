@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube Search</string>
+    <string name="search_hint">Search YouTube videos…</string>
+    <string name="search">Search</string>
+    <string name="sort_by">Sort by</string>
+    <string name="duration">Duration</string>
+    <string name="upload_date">Upload date</string>
+    <string name="channel_hint">Channel ID (optional)</string>
+    <string name="thumbnail">Video thumbnail</string>
+    <string name="no_description">No description</string>
+    <string name="channel_label">Channel: %1$s</string>
+    <string name="published_label">Published: %1$s</string>
+    <string name="hint_start">Type something and press Search to find videos 🎬</string>
+
+    <string name="error_empty">Please enter a search word first.</string>
+    <string name="error_no_internet">No internet connection. Please turn on Wi-Fi or mobile data and try again.</string>
+    <string name="error_no_results">No results found for \"%1$s\". Try another word.</string>
+
+    <string-array name="sort_options">
+        <item>Relevance</item>
+        <item>Upload date</item>
+        <item>View count</item>
+        <item>Rating</item>
+    </string-array>
+
+    <string-array name="duration_options">
+        <item>Any</item>
+        <item>Short (&lt; 4 min)</item>
+        <item>Medium (4–20 min)</item>
+        <item>Long (&gt; 20 min)</item>
+    </string-array>
+
+    <string-array name="date_options">
+        <item>Any time</item>
+        <item>Today</item>
+        <item>This week</item>
+        <item>This month</item>
+        <item>This year</item>
+    </string-array>
+</resources>
